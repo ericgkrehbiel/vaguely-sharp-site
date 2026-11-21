@@ -156,7 +156,7 @@ body {
   inset: -64px;
   background: url("assets/crt-grain.png") 0 0 / 384px 384px;
   image-rendering: pixelated;
-  opacity: 0.43875;
+  opacity: 0.351;
 }
 
 .crt__roll {
